@@ -82,6 +82,13 @@ const stories: Story[] = [
     description: "An engineer and teacher who built the core framework prototype for Safeword—a safety and health app for youth—cannot ensure it crosses the Great Firewall to protect the grandstudents in 中国 (Zhongguo) the project was largely initiated for. In reaching out to a feminist human-computer interaction scholar who is 台湾人 (Taiwanren) to share the project, the engineer realized he had to detail these barriers. Technical dependencies and forced peculiarities demanded by the censorship regime prevent rapid release or collaboration in 中国 on this now fully open source project. The 1.4 billion soul family there are informationally prevented through force and ideological discussion suppression from asking that last 'why' in so many fields of practice and study. The Great Firewall is a barrier to Family action: American and 台湾人 family helping 中国人 family.",
     impact: "Sovereign censorship firewalls frustrate multinational standards development and collaboration on critical dating safety layers; unprevented harm among grandchildren of 中国; Family severed from helping Family",
   },
+  {
+    title: "Pepper Spray⁵ Peace Protocol & Rossiya",
+    region: "Россия (Rossiya) & Україна (Ukraina)",
+    category: "Peace",
+    description: "In December 2026, open letters proposing a peace-seeking calm protocol—a nonviolent convention that puts pepper spray before any declaration of war—were drafted with Claude AI and addressed to President Zelenskyy, President von der Leyen, and President Trump. A peace protocol only works if both sides of a war can read it. Yet there is no clear, open route to put these letters before the government and people of Россия (Rossiya): Claude is not offered there, many Western platforms are blocked or throttled by Russian authorities, and a private citizen cannot tell which channels will reach a reader and which will vanish behind the firewall. The sender is left asking a question no peace-seeker should have to ask: how do I even get this to you?",
+    impact: "Nonviolent peace proposals cannot reliably reach one side of a war; the people of Rossiya are cut off from public offers of peace made in their name",
+  },
 ];
 
 export const Stories = () => {
